@@ -1,0 +1,290 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+#owner{
+  display: flex;
+  justify-content: center;
+  
+  
+}
+.nav{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    /* background-color: red; */
+    /* height: 70px; */
+    /* height: 0.8rem; */
+    margin: 40px 200px 40px;
+    width: 50vw;
+}
+.search{
+  
+}
+
+input{
+    height: 30px;
+    width: 160px;
+    border-color:rgb(162, 155, 155);
+    border-style: none;
+}
+
+.left{
+    padding: 20px;
+}
+
+.right{
+    padding: 20px;
+}
+
+.left-nav{
+    display: flex;
+    justify-content: space-evenly;
+    /* height: 0.8rem; */
+    
+
+}
+.right-nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* gap: 30px; */
+}
+
+
+.left2-nav{
+    background-color: rgb(244, 240, 240);
+    margin-top: 10px;
+    height: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius:20px;
+    border-style: none;
+}
+
+/** second header **/
+.second-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(244, 240, 240);
+    height:80px;
+    width: 2200px;
+    padding-left: 50px;
+    
+}
+  /** main dsigning **/
+
+  main{ 
+   display: flex;
+   justify-content:center;
+    margin: 40px 200px 40px;
+    /* background-color: brown; */
+    padding-left: 50px;
+  
+   
+   
+  }
+   
+#stsec{
+     font-weight: 100px;
+     /* margin-top: 40px; */
+     
+}
+  
+
+  .mainB1{
+       display: flex;
+       gap: 20px;
+  }
+  .mainB2{
+    display: flex;
+    background-color:rgb(203, 200, 200);
+    height:90px;
+    width:1100px;
+    justify-content:space-around;
+    align-items: center;
+    /* width: 50vw; */
+    border-radius:8px;
+    margin-top: 10px;
+     /* padding-left: 30px; */
+
+  }
+  .height{
+    height:40px;
+    
+  }
+  .mainB3{
+    gap: 30px;
+    display: flex;
+    padding-top: 20px;
+    align-items: center;
+    justify-content:space-between;
+  }
+  /* .main-div{
+    dis
+  } */
+  .mainB3A{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 10px;
+  }
+
+  .mainB3B{
+    margin-top: 20px;
+
+  }
+  .logo-container{
+    display: flex;
+    
+    /* margin-top: 10px; */
+    
+  }
+  .c{
+    padding: 10px;
+  }
+  #img{
+    height: 35px;
+    margin-bottom: 26px;
+    
+    
+  }
+  .mainB3C{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+
+  }
+  
+  .base-logo{
+    display: flex;
+  }
+  .mainB4logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+  }
+  .side-bar{
+    display: flex;
+    justify-content: space-between;
+    width: 13vw;
+    
+    margin-top: 10px;
+  }
+  .img2{
+    height: 40px;
+  }
+
+  .mainB4{
+    display: flex;
+    justify-content: space-between;
+  }
+  section{
+    gap: 10px;
+    padding: 20px;
+  }
+  .mainA1{
+    font-size: 30px;
+    font-weight: 100px;
+    font-size: 20px;
+    margin-top: 20px;
+  }
+  .power{
+    font-size: 20px;
+    font-weight: 20px;
+    margin-top: 10px;
+    color: grey;
+  }
+  .okk{
+    font-size: 30px;
+    font-weight: 30px;
+  }
+  .mainA7{
+    display: flex;
+    align-items: center;
+    height: 30px;
+    margin-top: 10px;
+    gap: 10px;
+  }
+  .mainA8{
+    display: flex;
+  }
+  #h2{
+    margin-top: 20px;
+    padding-left: 35px;
+  }
+  .sec-A{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    padding-left: 20px;
+  }
+  .m{
+    padding-left: 20px;
+    
+  }
+  .sec-one{
+    display: flex;
+    align-items: center;
+  }
+  .sec-four{
+    display: flex;
+    align-items: center;
+
+  }
+  .sec-03{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+  }
+  .h{
+    display: flex;
+    gap: 40px;
+    
+   
+  }
+  .line-01{
+     background-color: rgb(244, 240, 240);
+     border-radius:20px;
+     height: 50px;
+     width: 200px; 
+     text-align: center;
+     
+  }
+  .line-02{
+    height: 50px;
+    width: 270px;
+     border-radius:20px;
+    background-color: rgb(244, 240, 240);
+  }
+  .mdm{
+    font-size: 30px;
+  font-weight: 30px;
+  margin-top: 4px;
+  padding-left: 20px;
+  }
+  .mds{
+    font-size: 30px;
+  font-weight: 30px;
+  margin-top: 4px;
+  padding-left: 40px;
+  }
+  
+.one{
+  display: flex;
+  align-items: center;
+  
+  
+  
+}
+.mdn{
+  font-size: 30px;
+  font-weight: 30px;
+  margin-top: 4px;
+  padding-left: 10px;
+}

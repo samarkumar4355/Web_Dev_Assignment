@@ -1,0 +1,571 @@
+*{
+    /* margin: 0px; */
+    padding: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    /* background-color: rgb(255 255 255); */
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+/** navigation **/
+nav{
+    position:sticky;
+    top: 0px;
+    background-color: rgb(255 255 255 );
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+#nav-design{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+.nav-design2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.nav-content {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 30px;
+    padding-left: 30px;
+    flex-wrap: wrap;
+    
+}
+.nav-content a:hover{
+    color: brown;
+}
+
+a{
+    text-decoration: none;
+    color:rgb(89 89 89);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-icon{
+    font-size: 20px;
+}
+nav{
+    margin-top: 20px;
+    display: flex;
+    justify-content:space-around;
+    position: sticky;
+    top: 0px;
+}
+
+/** main **/
+
+
+#one {
+    margin-top: 20px;
+    display: flex;
+    /* IMPORTANT: Change gap to vw for a smooth, stable loop */
+    gap: 2vw;
+    /* New total width: (4 cards * 70vw) + (3 gaps * 2vw) = 286vw */
+    width: 286vw;
+    animation-name: myanimation;
+    animation-duration: 15s; /* You can make this faster or slower */
+    animation-iteration-count: infinite;
+    animation-timing-function: linear; /* Ensures a constant speed */
+    
+}
+
+/* ADD THIS NEW, CORRECTED ANIMATION */
+@keyframes myanimation {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Slide by the width of 3 cards + 3 gaps */
+    /* (70vw card + 2vw gap) * 3 = 216vw */
+    transform: translateX(-180vw);
+  }
+}
+.main-box{
+    height: 60vh;
+    width: 70vw;
+    background-color: brown;
+    border-radius: 20px;
+    
+   
+
+    
+}
+
+
+.one{
+   background-image: url(jio-gemini-homepagebanner-desktop.webp);
+   background-size:cover;
+   padding-left: 20px;
+   padding-top: 20px;
+   
+}
+#but{
+    color:white;
+     height: 35px;
+     width: 150px;
+     border-style: none;
+}
+#but:hover{
+    color:darkorange;
+    background-color: aqua;
+    box-shadow: 10px 10px 0px solid black;
+}
+.early{
+    margin-top: 50px;
+}
+
+.to{
+   background: url(jiohomepage-desk-13102025.webp); 
+   background-size:contain;
+   padding-left: 20px;
+   padding-top:.8rem;
+}
+.th{
+    background-image: url(desk-484.webp);
+    background-size:cover;
+    background-repeat: no-repeat;
+    padding-left: 20px;
+   padding-top: 20px;
+}
+.fr{
+    background-image: url(jio-gemini-homepagebanner-desktop.webp);
+    background-size:cover;
+    padding-left: 20px;
+   padding-top: 20px;
+}
+
+/**section2**/
+
+h1{
+    font-size: 40px;
+    font-weight: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.heading{
+    display: flex;
+    justify-content: center;
+    
+    
+}
+#icon{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    /* background-color: brown; */
+    gap:20px;
+    
+}
+.tag{
+    background-color:rgb(245 245 245);
+    display: flex;
+    width: 200px;
+    height: 50px;
+    justify-content:space-around;
+    align-items: center;
+    border-radius: 40px;
+
+
+}
+.mobile{
+    background-color: rgb(29 59 194);
+    height:40px;
+    width:100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+}
+input{
+    height:40px;
+    width:250px;
+    /* border-style: none; */
+    border-radius:6px ;
+}
+#bar{
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  width: 500px;
+  gap: 20px;
+
+}
+.search{
+    border-style: none;
+    border: 2px solid black ;
+}
+.search:hover{
+    background-color:antiquewhite;
+}
+.proceed{
+     background-color: rgb(29 59 194);
+     width:120px ;
+     height: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    /* gap:20px; */
+    border-radius: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+    
+
+}
+
+
+.hover{
+    display: flex;
+    margin-top:70px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.six{
+    /* background-color: rgb(232 235 247); */
+    height: 10px;
+   
+}
+img{
+    height: 50px;
+}
+.para{
+    padding-left: 20px;
+    font-size: 15px;
+    padding-left: 2px;
+     margin-top: 6px;
+}
+.last{
+    margin-top: 100px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+/** main-3**/
+
+#flex{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    height: 100vh;
+    /* background-color: brown; */
+}
+.box{
+    height:85vh;
+    width: 42vw; 
+    border-radius: 20px;  
+    background-image: url("s_mobile.webp" );
+    background-size:cover;
+    background-repeat: no-repeat;
+    padding-left: 20px;
+    padding-top: 20px;
+    
+    
+}
+.zox{
+     height:85vh;
+    width: 42vw; 
+    border-radius: 20px; 
+    background-image: url(s_home.webp);
+    background-size:cover;
+    background-repeat: no-repeat;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+#style{
+    border-style: none;
+    border: 1px solid white;
+    margin-top: 20px;
+
+}
+#style:hover{
+    box-shadow: 0px 0px 10px 0px greenyellow;
+    background-color: rgb(5, 162, 134);
+}
+.khuda{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+.long-img{
+    background-image:url(l_cloud.webp);
+    width: 80vw;
+    height: 70vh;
+    background-size:contain;
+    background-repeat: no-repeat;
+    border-radius: 20px; 
+}
+.design{
+    padding-left: 40px;
+    padding-top: 50px;
+}
+.short-one{
+    height:85vh;
+    width: 42vw; 
+    border-radius: 20px; 
+    background-image: url(m_saavn.webp);
+    background-size:cover;
+     background-repeat: no-repeat;
+    
+}
+.short-to{
+    height:85vh;
+    width: 42vw; 
+    border-radius: 20px; 
+    background-image:url(s_mart.webp);
+    background-size:cover;
+     background-repeat: no-repeat;
+}
+.short-container{
+    display: flex;
+    gap: 10px;
+    margin-top: 2px;
+}
+
+.end-img{
+    
+    background-image:url(s_finance.webp);
+    width: 85vw;
+    height: 60vh;
+    background-size:cover;
+    background-repeat: no-repeat;
+    border-radius: 20px; 
+    margin-top: 30px;
+}
+
+/**button**/
+
+.class{
+    margin-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.button{
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-items: center;
+ 
+}
+button{
+   height: 50px;
+   width: 180px;
+   font-size: 20px;
+   background-color: blue;
+   border-radius: 20px;
+   
+}
+#info{
+    display: flex;
+    /* flex-wrap: wrap; */
+    gap: 2vw;
+    width:142vw;
+    margin-top: 60px;
+    animation-name: myanimationtwo;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes myanimationtwo{
+   0%{transform: translateX(0);}
+   100%{ transform:translateX(-30vw);}
+}
+.info{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* align-items: center; */
+    height: 350px;
+    width:22vw;
+    border-radius: 20px;
+    flex-direction: column;
+    /* background-color: blueviolet; */
+    font-size:19px;
+    padding-left: 20px;
+    padding-bottom: 10px ;
+    border: 2px solid black;
+}
+.info:hover{
+    box-shadow: 0px 0px 20px red;
+    background-color:rgb(237, 138, 67);
+    border:none ;
+    
+}
+.new-img{
+    background-image: url(L_1184x520-17.webp);
+    background-repeat: no-repeat;
+    background-size:cover;
+    height:65vh;
+    width: 80vw; 
+    border-radius: 20px; 
+    
+    margin-top:50px;
+    padding-left: 100px;
+    
+}
+#new-img{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px; 
+
+}
+.heading-last{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items:center ;
+    flex-direction: column;
+    margin-top: 50px;
+    
+}
+.last-flex{
+    display: flex;
+    flex-wrap: wrap;
+    gap:1vw;
+    width:165vw;
+    margin-top: 50px;
+    animation-name: myanimationthree;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes myanimationthree{
+    0%{transform: translateX(0);}
+    100%{transform:translateX(-50vw);}
+}
+.moving-n{
+    height:550px;
+    width:32vw;
+    /* background-color: brown; */
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 20px;
+    /* border: 2px solid black; */
+}
+
+
+.fit-content{
+    width:100%;
+    height:50% ;
+     border-radius: 20px;
+}
+.gap{
+    margin-top: 10px;
+}
+#yaad{
+   height:22px;
+   width:90px;
+    font-size: 15px;
+    background-color: blue;
+    color: white;
+    
+    border-radius: 6px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.content{
+    padding-left: 20px;
+    /* margin-top: 20px; */
+    display: flex;
+    /* flex-direction: column; */
+    gap: 40px;
+}
+.duri{
+    padding-top: 50px;
+}
+
+
+/**Blue main**/
+
+.blue-main{
+    height:23vw;
+    background-color:rgb(29 59 194);
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+    /* margin-top: 10px; */
+    /* gap: 50px; */
+}
+.blue-button{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: transparent;
+
+   
+}
+#b:hover{
+   background-color: yellowgreen;
+   box-shadow: 0px 0px 10px black;
+}
+#b{
+    background-color: transparent;
+     color: rgb(206 206 251);
+     border:none ;
+     border: 2px solid rgb(206 206 251);
+}
+
+
+/**footer**/
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+}
+ul{
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction:column;
+    gap: 20px;
+    
+}
+.paragraphs{
+    font-size:20px ;
+    font-weight: 30px;
+}
+.footer{
+    font-size: 30px;
+    margin-top: 20px;
+    gap: 20px;
+}
+.footer a:hover{
+  background-color: blue;
+  color: brown;
+  border-radius: 10px;
+}
+
+#raise{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-items:center;
+    font-size: 10px;
+    gap: 20px;
+
+}

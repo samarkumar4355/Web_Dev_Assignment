@@ -1,0 +1,53 @@
+body{
+    background: linear-gradient(to left, black, blue );
+}
+
+
+#needle {
+  width: 10px;
+  height: 120px;
+  background: red;
+
+
+   position: absolute;
+   bottom: 0;
+   left: 50%;
+   
+   transform: translateX(-50%) rotate(-90deg);
+   transform-origin: bottom center;
+   transition: transform .5s ease;
+
+
+   
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);    /*  This line creates triangle */  /* use if you have to make needle sharp at top */
+}
+
+
+.meter {
+  position: relative;
+  width: 300px;
+  height: 150px;
+  border: 5px solid red;
+  margin: 30vh auto 50px auto;
+  background-color: black;
+  
+}
+
+
+
+
+
+#button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+button{
+    background-color:chocolate;
+    border: 2px solid red;
+    border-radius: 10px;
+    height: 50px;
+    width: 90px;
+    box-shadow: 0px 0px 20px rgb(33, 32, 32);
+}

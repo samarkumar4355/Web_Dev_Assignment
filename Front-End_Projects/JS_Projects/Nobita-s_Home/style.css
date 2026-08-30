@@ -1,0 +1,201 @@
+body{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, blue, black);
+}
+
+/* door manupulation */
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+.frame{
+    background-color: rgb(44, 25, 25);
+    height: 420px;
+    width: 300px;
+    position: relative;
+    perspective: 1000px;  /*  3D effect */
+}
+
+
+  /* clock handle */
+.pull{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    top: 45%;
+    right: 30px;
+    
+}
+.door{
+    height: 400px;
+    width: 280px;
+    background-color: red;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    position: absolute;
+    top: 10px;
+    transform-origin: left;  
+    transition: transform 1s ease;
+     
+
+    
+}
+
+
+
+
+
+
+
+
+
+/* clock manupulation */
+
+.clock{
+    height: 160px;
+    width: 160px;
+    border-radius: 50%;
+    background-color:grey;
+    position: relative;
+    border: 2px solid red;
+    box-shadow: 0px 0px 10px  black;
+
+
+    position: absolute;
+    top: 20px;
+    left: 60px;
+}
+
+   /* clock centre */
+
+.wall{
+   
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  /* background: lightgrey; */
+  transform: translateZ(-150px); 
+  background-image: url(Wall_Background.jpeg);
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+.circle{
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background-color: black;
+    position: relative;
+    top: 47%;
+    left: 47%;
+}
+
+.number {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    color: black;
+
+    transform: rotate(calc(30deg * var(--i)));
+}
+
+.number span {
+    display: inline-block;
+    transform: rotate(calc(-30deg * var(--i)));
+}
+
+.needle-one{
+    height: 50px;
+    width: 4px;
+    background-color:red;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: top;
+    transform: rotate(180deg);
+    transition: transform 0.5s linear;
+}
+
+
+.needle-two{
+    height: 55px;
+    width: 2.5px;
+    background-color:green;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin:top;
+    transform: rotate(180deg);
+    transition: transform 0.5s linear;
+}
+
+
+.needle-three{
+    height: 60px;
+    width: 1px;
+    background-color:white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: top;
+    transform: rotate(180deg);
+    transition: transform 0.5s linear;
+}
+
+
+
+/* button */
+
+.controls {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: 1px solid red;
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: grey;
+}
+
+
+/* nobita */
+
+
+.nobita {
+    position: absolute;
+    top: 200px;
+    transform: translateZ(-150px); 
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    animation: handWave 2s infinite;
+}
+
+@keyframes handWave {
+    0% { background-image: url(1.png); }
+    50% { background-image: url(2.png); }
+    100% { background-image: url(1.png); }
+}
+

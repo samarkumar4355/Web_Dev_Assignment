@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1 style="color: red;"> Nobita's Home (Mini Project ---> 03)</h1>
+    
+    <main>
+     <!-- door -->
+     <div class="frame">
+
+        <div class="wall">
+
+            <div class="clock" >
+
+            <div class="number" style="--i:1"><span>1</span></div>
+            <div class="number" style="--i:2"><span>2</span></div>
+            <div class="number" style="--i:3"><span>3</span></div>
+            <div class="number" style="--i:4"><span>4</span></div>
+            <div class="number" style="--i:5"><span>5</span></div>
+            <div class="number" style="--i:6"><span>6</span></div>
+            <div class="number" style="--i:7"><span>7</span></div>
+            <div class="number" style="--i:8"><span>8</span></div>
+            <div class="number" style="--i:9"><span>9</span></div>
+            <div class="number" style="--i:10"><span>10</span></div>
+            <div class="number" style="--i:11"><span>11</span></div>
+            <div class="number" style="--i:12"><span>12</span></div>
+
+            <!-- needle -->
+             <div class="needle-one" id="hour"></div>
+             <div class="needle-two" id="minute"></div>
+             <div class="needle-three" id="second"></div>
+
+             <!-- circle -->
+              <div class="circle"></div>
+
+              <div class="nobita"></div>
+        </div>
+       
+
+     </div>
+
+         
+     <div class="door" id="door">
+            <!-- handle -->
+         <div class="pull" style="border: 1px solid black;" id="pull"></div>
+     </div>
+
+        
+
+     </div>
+
+     </main>
+     
+    <div class="controls">
+       <button id="openBtn" onclick="OpenDoor()">Open Door</button>
+       <button id="closeBtn" onclick="CloseDoor()">Close Door</button>
+    </div>
+
+
+    <script src="app.js"></script>
+   
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>N Queens Visualizer</title>
+  <style>
+    body { text-align: center; font-family: Arial; }
+    .board {
+      display: grid;
+      grid-template-columns: repeat(4, 60px);
+      gap: 5px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .cell {
+      width: 60px;
+      height: 60px;
+      font-size: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid black;
+    }
+  </style>
+</head>
+<body>
+
+<h2>N-Queens Visualizer (n = 4)</h2>
+<button onclick="start()">Start</button>
+
+<div id="board" class="board"></div>
+
+<script>
+const n = 4;
+let board = Array.from({length: n}, () => Array(n).fill('.'));
+
+function drawBoard() {
+  const boardDiv = document.getElementById("board");
+  boardDiv.innerHTML = "";
+
+  for(let i = 0; i < n; i++){
+    for(let j = 0; j < n; j++){
+      let cell = document.createElement("div");
+      cell.className = "cell";
+      cell.textContent = board[i][j] === 'Q' ? "👑" : "";
+      boardDiv.appendChild(cell);
+    }
+  }
+}
+
+// Delay for visualization
+function sleep(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+// CHECK FUNCTION (same logic)
+function check(row, col) {
+  let r = row, c = col;
+
+  // column
+  while(r >= 0){
+    if(board[r][c] === 'Q') return false;
+    r--;
+  }
+
+  // left diagonal
+  r = row; c = col;
+  while(r >= 0 && c >= 0){
+    if(board[r][c] === 'Q') return false;
+    r--; c--;
+  }
+
+  // right diagonal
+  r = row; c = col;
+  while(r >= 0 && c < n){
+    if(board[r][c] === 'Q') return false;
+    r--; c++;
+  }
+
+  return true;
+}
+
+// SOLVE (with animation)
+async function solve(row) {
+  if(row === n){
+    return true;
+  }
+
+  for(let col = 0; col < n; col++){
+    if(check(row, col)){
+      board[row][col] = 'Q';
+      drawBoard();
+      await sleep(500);
+
+      if(await solve(row + 1)) return true;
+
+      // BACKTRACK
+      board[row][col] = '.';
+      drawBoard();
+      await sleep(500);
+    }
+  }
+
+  return false;
+}
+
+async function start(){
+  await solve(0);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,291 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body{
+     background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+
+#body {
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    
+
+
+    /* background-color: red; */
+    gap: 40px;
+    
+}
+
+/* Main Container */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    /* width: 300px; */
+    text-align: center;
+    box-shadow: 0px 0px 25px  rgb(39, 38, 38);
+    background: linear-gradient(180deg, #00b09b, #96c93d);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    color:Black;
+    /* background: transparent; */
+   
+    
+}
+.container:hover{
+     transform: scale(1.1); 
+}
+
+.newcontainer {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 0px 25px  rgb(39, 38, 38);
+     background: linear-gradient(to right, #bdc3c7, #2c3e50);
+    transition: transform 0.3s ease;
+    
+    cursor: pointer;
+    color: rgb(74, 4, 4);
+    
+}
+.newcontainer:hover{
+   transform: scale(1.1); 
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+   
+}
+
+.search-box input {
+   
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+   
+}
+
+
+/* Button */
+.search-box button {
+    padding: 10px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    
+}
+
+.search-box button:hover {
+    background: #007bff;
+}
+
+
+/* Error Message */
+#error {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+
+/*AQI manupulatoin */
+
+/* .newcontainer{
+    height : 300px;
+    width : 500px;
+    background-color: red;
+} */
+
+
+#time-container{
+   background: white;
+    padding: 30px;
+    border-radius: 15px;
+    /* width: 300px; */
+    text-align: center;
+    box-shadow: 0px 0px 25px  rgb(39, 38, 38);
+     background: linear-gradient(to right, #ff7e5f, #feb47b);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+ 
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    
+    
+}
+
+#time-container:hover{
+    transform: scale(1.1); 
+}
+
+.main-div{
+    display: flex;
+    justify-content: space-evenly;
+    /* align-items: center; */
+    /* flex-direction: column; */
+    gap: 10px;
+    /* background-color: brown; */
+    
+}
+
+
+/* dynamic card formation */
+
+#weatherCards, #aqiCards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card {
+  animation: fadeIn 0.5s ease-in;
+
+}
+
+
+
+.card {
+  color: green;
+  font-size: 50x;
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px black;
+  min-width: 150px;
+  height: 100px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  box-shadow: 0px 0px 10px #4facfe;
+}
+
+/* Temperature */
+.temp {
+  background: url("https://images.unsplash.com/photo-1501973801540-537f08ccae7b");
+}
+
+/* Humidity */
+.humidity {
+  background: url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21");
+}
+
+/*  Wind */
+.wind {
+  background: url("https://images.unsplash.com/photo-1504608524841-42fe6f032b4b");
+}
+
+/*  Condition */
+.condition {
+  background: url("https://images.unsplash.com/photo-1501630834273-4b5604d2ee31");
+}
+
+/*  City */
+.city {
+  background: url("https://images.unsplash.com/photo-1494526585095-c41746248156");
+}
+
+
+.AQI {
+    
+  background: url("https://images.unsplash.com/photo-1508057198894-247b23fe5ade" );
+}
+
+.PM10 {
+  background: url("https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f");
+}
+
+.PM25 {
+  
+  background: url("https://images.unsplash.com/photo-1477959858617-67f85cf4f1df");
+}
+
+.Major {
+  background: url("https://images.unsplash.com/photo-1528825871115-3581a5387919");
+}
+.Rank{
+    border: 3px solid black;
+    background-color: rgb(142, 184, 221);
+}
+/* back-button */
+#back-button{
+    width:80px;
+    height: 30px;
+    margin-left: 50px;
+    margin-top: 50px;
+    background: transparent;
+    border: 2px solid rgb(81, 19, 19);
+    border-radius: 20px;
+    box-shadow:0px 0px 10px #ff7e5f;
+
+}
+
+
+
+
+/* AQI Meter */
+
+.aqi-meter {
+  position: relative;
+  width: 300px;
+  margin: 20px auto;
+}
+
+.gauge {
+  width: 100%;
+}
+
+/* Needle */
+#needle {
+  position: absolute;
+  bottom: 30px;  
+  left: 50%;
+
+  width: 4px;
+  height: 110px;
+
+  background: linear-gradient(to top, black, gray);
+  border-radius: 3px;
+
+  transform-origin: bottom center;
+  transform: translateX(-50%) rotate(-90deg);
+
+  transition: transform 0.5s ease;
+}
+
+/* center circle */
+#needle::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 16px;
+  height: 16px;
+
+  background: black;
+  border-radius: 50%;
+}

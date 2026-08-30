@@ -1,0 +1,113 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather + AQI</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+
+
+
+    <!-- Back Button -->
+          <button id="back-button" onclick="back()">⬅</button>
+
+
+
+<main id="body">
+     <!-- Main Container -->
+    <section class="container">
+
+        <h1 id="weather">Check Weather</h1>
+
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name">
+            <button onclick="showWeather()">Check Weather</button>
+        </div>
+
+        <!-- Error -->
+        <p id="error" style="color:red;"></p>
+
+        <div id="weatherCards"></div> <!-- card formation during showing weather-->
+
+
+        <!-- Weather Info -->
+         
+         <div class="one"> <h2 id="cityName"></h2></div>
+
+         
+         <div class="one"><p id="temperature"></p></div>
+         <div class="one"> <p id="description"></p></div>
+         <div class="one"><p id="humidity"></p></div>
+         <div class="one"> <p id="wind"></p></div>
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- AQI Container -->
+    <section class="newcontainer">
+
+        <h1> Check AQI </h1>
+
+        <div class="search-box">
+            <input type="text" id="cityInputt" placeholder="Enter city for AQI">
+            <button onclick="showAQI()">Check AQI</button>
+        </div>
+
+        <p id="errorr" style="color:white;"></p>
+
+        <div id="aqiCards"></div> <!-- card formation during showing AQI-->
+
+        <!-- AQI Data -->
+        <h2 id="cityName"></h2>
+        <p id="aqi"></p>
+        <p id="pm10"></p>
+        <p id="pm25"></p>
+        <p id="rank"></p>
+        <p id="major"></p>
+
+
+
+
+        <!-- AQI Meter -->
+        <div class="aqi-meter">
+        <img src="aqi-scale.png" class="gauge" style="display: none;">  
+        <div id="needle" style="display: none;"></div>
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+    <section id="time-container">
+        <p class="time" style="padding:12px 12px;"> <h1 id="ttime"></h1></p>
+         <!-- <p class="date" style="padding:12px 12px;">Today : <h1 id="date"></h1></p> -->
+         <h1 id="month"></h1>
+         <p id="datecontainer"></p>
+    </section>
+
+    
+
+
+</main>
+
+
+
+ <!-- JS Link -->
+    <script src="script.js"></script>
+    
+ </body>
+ </html>
