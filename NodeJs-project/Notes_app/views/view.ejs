@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Notes</title>
+   
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 30px;
+        }
+
+        h1{
+            text-align: center;
+            color: black;
+        }
+
+        .note{
+            background-color: white;
+            border: 1px solid gray;
+            border-radius: 5px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        a{
+            text-decoration: none;
+            color: blue;
+        }
+
+        .add-btn{
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        button{
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <form action="/notes" method="GET">
+
+        <input  type="text" name="search"  placeholder="Search by title">
+ 
+        <button type="submit" style="background-color: yellowgreen; color: black;">Search</button>
+
+    </form>
+
+      <br>
+
+    <h1>All Notes</h1>
+
+    <a href="/notes/new" class="add-btn">Add New Note</a>
+
+    <br><br>
+
+    <% if(data.length == 0){ %>
+
+        <h2>No Notes Found</h2>
+
+    <% } %>
+
+    <% for(let i = 0; i < data.length; i++){ %>
+
+        <div class="note">
+
+            <h3>Created At</h3>
+
+            <p><%= data[i].createdAt.toLocaleString() %> </p>
+            <br>
+
+                
+            <h3>Last Updated</h3>
+
+            <p> <%= data[i].updatedAt.toLocaleString() %>  </p>
+            <br>
+ 
+            <h2>Title</h2>
+
+            <pre><%= data[i].title %></pre>
+
+            <h2>Body</h2>
+
+            <pre><%= data[i].body %></pre>
+
+            <a href="/notes/<%= data[i]._id %>">View</a>
+
+            <br><br>
+
+            <a href="/notes/<%= data[i]._id %>/edit">Edit</a>
+
+            <br><br>
+
+           
+
+            <form action="/notes/<%= data[i]._id %>/delete" method="POST"  onsubmit="return confirm('Are you sure you want to delete this note?')">
+
+                <button type="submit">Delete</button>
+
+            </form>
+
+        </div>
+
+    <% } %>
+
+</body>
+
+</html>

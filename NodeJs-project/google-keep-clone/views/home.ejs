@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Keep Notes</title>
+    <link rel="stylesheet" href="/style.css">
+    
+</head>
+<body>
+
+    <nav> <h2 style="color: white;">Keep Your Notes Here 📚</h2></nav>
+    <hr>
+
+
+
+
+     <h1 style="padding-left: 50px;">Create Note : </h1>
+
+    <form action="/create" method="POST">
+
+        <input  type="text"  name="title" placeholder="Enter Title:"  >
+           
+          <!-- <br><br> -->
+          <hr>
+
+        <textarea  name="content"  placeholder="Write your note here..."  rows="8" cols="30"  required  ></textarea>
+           
+
+          <br><br>
+
+        <button type="submit">  Save Note  </button>
+        
+    </form>
+
+
+
+   <h2>All Notes : </h2>
+
+<div class="notes-container">
+
+    <% allNotes.forEach((note)=>{ %>
+
+        <div class="note-card">
+
+            <h2><%= note.title %></h2>
+            
+            <p class="note-content"><%= note.content %></p>
+    
+            <div id="control-button">
+                <a href="/delete/<%= note._id %>" ><button style="background-color: red;"> Delete</button></a>
+               
+                <a href="/update/<%= note._id %>" ><button type="submit" >Update Note  </button></a>
+
+            </div>
+        </div>
+
+    <% }) %>
+
+</div>
+
+<footer>
+    <hr>
+    <h2 style="text-align: center;">Designed by Samar with ☕️</h2>
+</footer>
+
+</body>
+</html>

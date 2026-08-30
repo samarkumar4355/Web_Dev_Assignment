@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Student Querry Form</h2>
+
+        <form action="/submit" method="POST">
+
+           <label>Gender</label><br>
+
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <br><br>
+
+            <label>Name</label>
+            <input type="text" name="name" required  pattern="[A-Za-z ]+">
+
+            <label>Roll Number</label>
+            <input type="number" name="rollNo" min="1"  pattern="[1-9]" required>
+
+            <label>Student ID</label>
+            <input type="text" name="studentId" min="1" pattern="[0-9]+" required >
+
+            <label>Email</label>
+            <input type="email" name="email"  pattern=".+@gmail.com" required>
+
+            <label>Explain Querry</label>
+            <textarea name="address" rows="6" maxlength="100"  placeholder="Explain here"></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

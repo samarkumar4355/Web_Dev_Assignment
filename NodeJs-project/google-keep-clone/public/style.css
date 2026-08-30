@@ -1,0 +1,95 @@
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+footer{
+    margin-top:15vw;
+    margin-bottom: 0px;
+}
+form{
+    margin-bottom: 30px;
+    background-color: white;
+    width: fit-content;
+    border-radius: 20px;
+}
+
+input{
+    border: none;
+    color: black;
+    border-radius: 20px;
+   
+    
+}
+
+input,
+textarea{
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+}
+input:focus,
+textarea:focus {
+    outline: none;
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px ;
+    box-shadow: 0px 0px 10px black;
+    margin: 10px;
+    border: none;
+    
+}
+button:hover{
+    border-radius: 30px;
+}
+.notes-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2vw;
+    margin-bottom: 50px;
+    
+    
+}
+
+.note-card{
+    width: 300px;
+     height: 200px;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: rgb(130, 127, 127);
+    color: black;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    position: relative;
+   
+    box-shadow: 0px 0px 10px rgb(159, 35, 35);
+}
+
+.note-card:hover{
+    background-color: rgb(246, 242, 242);
+    color: black;
+    
+}
+
+.note-content{
+    padding-right: 10px;
+    text-align: left;
+    
+}
+
+#control-button{
+    position: absolute;
+    bottom: 10px;
+
+   
+}
+#control-button:hover{
+    border-radius: 30px;
+}
